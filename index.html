@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Siddhartha | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* THEME */
+:root {
+  --bg: #f8f5f2;
+  --text: #1f1f1f;
+  --accent: #b76e79;
+  --soft: #e9dcd6;
+  --white: #ffffff;
+}
+
+/* BODY */
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 10%;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(248,245,242,0.7);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+}
+
+nav h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--text);
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  font-family: 'Playfair Display', serif;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero span {
+  color: var(--accent);
+}
+
+.hero p {
+  margin-top: 15px;
+  color: #666;
+  opacity: 0;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  transition: 0.3s;
+  opacity: 0;
+  animation: fadeUp 1.4s ease forwards;
+}
+
+.btn:hover {
+  background: var(--accent);
+  color: white;
+}
+
+/* SECTIONS */
+section {
+  padding: 100px 12%;
+}
+
+/* HEADINGS */
+h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+/* CARDS */
+.card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: 0.4s;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 25px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 50px;
+  color: #888;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.show {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  transition: 0.8s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h2>Siddhartha</h2>
+  <div>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Siddhartha <span>Shekhar</span></h1>
+    <p>Crafting digital presence with strategy, content & intent</p>
+    <a href="#work" class="btn">Explore Work</a>
+  </div>
+</div>
+
+<!-- WORK -->
+<section id="work">
+  <h2>Selected Work</h2>
+
+  <div class="grid">
+
+    <div class="card reveal">
+      <h3>Instagram Growth Project</h3>
+      <p>
+        Built niche content strategy using reels, hooks and emotional storytelling.
+        Focused on retention and engagement patterns.
+      </p>
+    </div>
+
+    <div class="card reveal">
+      <h3>Rental Platform Experience</h3>
+      <p>
+        Real-world exposure to customer interaction, negotiation and property presentation.
+      </p>
+      <a href="https://sid628711-sys.github.io/paul-properties3/" class="btn">View</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Capabilities</h2>
+
+  <div class="grid">
+    <div class="card reveal">Content Strategy</div>
+    <div class="card reveal">Digital Marketing</div>
+    <div class="card reveal">Social Media Growth</div>
+    <div class="card reveal">Copywriting</div>
+    <div class="card reveal">Video Editing</div>
+    <div class="card reveal">Customer Psychology</div>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+
+  <div class="card reveal">
+    <p>📞 +91 6287113334</p>
+    <p>📧 sid628711@gmail.com</p>
+    <p>📍 Jamshedpur, Jharkhand</p>
+
+    <a href="mailto:sid628711@gmail.com" class="btn">Start a Conversation</a>
+  </div>
+
+</section>
+
+<footer>
+  <p>Designed with clarity & intent</p>
+</footer>
+
+<!-- JS ANIMATION -->
+<script>
+
+const reveals = document.querySelectorAll('.reveal');
+
+window.addEventListener('scroll', () => {
+  reveals.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < window.innerHeight - 80){
+      el.classList.add('show');
+    }
+  });
+});
+
+</script>
+
+</body>
+</html>
